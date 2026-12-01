@@ -1,0 +1,109 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 30 nov. 2026, 6:57:58 p. m.
+    Author     : alira
+*/
+
+/* Paleta  la misma del proyecto SistemaEmpleados */
+:root {
+    --fondo: #F5F8F2;
+    --principal: #4C8232;
+    --secundario: #DCEBD2;
+}
+
+/* Base de la página */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 13px;
+    background-color: var(--fondo);
+    margin: 0;
+    padding: 20px;
+}
+
+/* Tarjeta blanca centrada */
+.contenedor {
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: var(--principal);
+    font-size: 22px;
+}
+
+/* Panel con borde verde y título (como el TitledBorder) */
+fieldset {
+    background-color: white;
+    border: 1px solid var(--principal);
+    padding: 12px 16px;
+}
+
+legend {
+    color: var(--principal);
+    font-weight: bold;
+    padding: 0 6px;
+}
+
+/* Campos del formulario */
+label {
+    display: block;
+    margin-top: 8px;
+}
+
+input[type="number"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 3px 6px;
+    font-family: inherit;
+    font-size: 13px;
+    border: 1px solid gray;
+}
+
+/* ===== Botones ===== */
+.botones {
+    text-align: center;
+    margin-top: 14px;
+}
+
+button, .boton {
+    width: 145px;
+    height: 34px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    background-color: var(--principal);
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    line-height: 34px;
+    text-align: center;
+}
+
+.boton-claro {
+    background-color: var(--secundario);
+    color: black;
+}
+
+/* resultados */
+.error {
+    color: #b00020;
+    font-weight: bold;
+}
+
+ul {
+    line-height: 1.8;
+}
+
+/* Imagen de la figura en el resultado */
+.figura-img {
+    display: block;
+    max-width: 200px;
+    max-height: 200px;
+    margin: 8px auto;
+}
